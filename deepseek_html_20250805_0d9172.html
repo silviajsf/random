@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Faiz</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Montserrat:wght@300;400;500&display=swap');
+        
+        /* Base Styles */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            color: #333;
+            background: #f8f9fa;
+            line-height: 1.8;
+        }
+
+        /* Opening Scene */
+        .opening-scene {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+            transition: opacity 1s, transform 1s;
+        }
+
+        .opening-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: #4a6bff;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 1s ease-out 0.3s forwards;
+        }
+
+        .opening-subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 30px;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 1s ease-out 0.6s forwards;
+        }
+
+        .open-btn {
+            padding: 12px 30px;
+            background: #4a6bff;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 1s ease-out 0.9s forwards;
+        }
+
+        .open-btn:hover {
+            background: #3a5bef;
+            transform: translateY(-2px);
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 60px 20px;
+            display: none;
+        }
+
+        .letter {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .letter p {
+            margin-bottom: 20px;
+        }
+
+        /* Quote */
+        .quote {
+            text-align: center;
+            margin: 40px 0;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.4rem;
+            color: #4a6bff;
+        }
+
+        /* Signature */
+        .signature {
+            text-align: right;
+            margin-top: 40px;
+            font-style: italic;
+            color: #666;
+        }
+
+        /* Floating Elements */
+        .floating-elements {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .floating-item {
+            position: absolute;
+            opacity: 0;
+            animation: float-up 10s linear infinite;
+            font-size: 20px;
+            color: rgba(74, 107, 255, 0.4);
+        }
+
+        @keyframes float-up {
+            0% {
+                transform: translateY(100vh) rotate(0deg) scale(0.8);
+                opacity: 0;
+            }
+            20% {
+                opacity: 0.6;
+            }
+            80% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg) scale(1);
+                opacity: 0;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .opening-title {
+                font-size: 2.2rem;
+            }
+            .letter {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Opening Scene -->
+    <div class="opening-scene" id="openingScene">
+        <h1 class="opening-title">A Letter For You</h1>
+        <p class="opening-subtitle">When words need more than just paper</p>
+        <button class="open-btn" id="openBtn">Read Letter</button>
+    </div>
+
+    <!-- Floating Elements -->
+    <div class="floating-elements" id="floatingContainer"></div>
+
+    <!-- Main Content -->
+    <div class="container" id="mainContainer">
+        <div class="letter">
+            <p>First of all, sorry ya, Faiz. Aduh omg, maybe kamu juga muak ya dengar aku minta maaf terus. Tapi ya, here I am again, karena aku tuh honestly takut banget kalau sampai nyakitin orang. Kadang aku juga nggak ngerti kenapa aku segampang itu merasa perlu bilang sorry, mungkin karena aku ngerasa lebih baik over-apologize daripada nggak bilang sama sekali. And I don't know, it's just in my nature, aku selalu pengen komunikasiin sesuatu kalau aku ngerasa ada yang harus aku sampaikan. Sebenernya, aku bisa aja keep semua ini buat diriku sendiri. Aku pernah kok. Most of the time, I do. Tapi lately… I don't know why, banyak banget hal yang aku hold di kepala dan hati, dan rasanya udah nggak bisa ditahan lagi. And maybe you'll see me like this a lot kalau aku sedih, kalau aku seneng, kalau aku suka something or someone, I'll pour it out, either lewat tulisan atau gambar. That's just how I work.</p>
+            
+            <p>Actually aku lagi belajar coding akhir-akhir ini, itu kenapa aku ngirim website mulu… Cuma karena it feels like… the best way to let things out right now. And also, I guess I wanted to give something personal. Tapi jujur, aku masih malu banget setelah terakhir kali aku kirim website confess itu ke kamu. Like omg, aku impulsif banget, dan aku ngerasa memalukan diriku sendiri. I know it might look like I wanna have you, but that's not really what I mean. Aku cuma pengen nyampein aja, biar nggak nyangkut di kepalaku. That's all. Sometimes I think, kalau aku nggak nyampein, malah bakal jadi beban di kepala sendiri.</p>
+            
+            <p>And then there's you… kamu tuh baik banget, Faiz. I mean, why? Kok kamu bisa sebaik itu sih? Kadang aku nggak bisa bedain kamu jga ngerasain something yg aku rasa atau kamu nyoba buat ngehargain. That's what makes my brain go in circles. Like, kalau kamu emang gitu, ya I'm happy. Tapi kalau ternyata kamu cuma ngehargain, ya aku jadi takut, takut kalau aku selama ini cuma ganggu aja. Bahkan kemarin aku sampai bilang ke diri sendiri: "No, Silvia. Don't text him. Stay away." Because I thought… maybe I'm just a burden. You'll be fine without me chatting you, maybe even better. Dan itu nyesek, tapi aku nggak bisa nggak mikirin itu.</p>
+            
+            <p>Tadi aja, aku kepikiran mau cerita sesuatu yang totally random dan nggak penting, terus langsung pengen kirim ke kamu. But then my brain said: "No, jangan. Kamu udah cukup ngerepotin Faiz." And I stopped. Sama kemarin juga gitu. And honestly, I hate that feeling ... like I'm stopping myself from being me. It's not fun, it's not comfortable, tapi entah kenapa akhir-akhir ini aku sering banget ngerem diri sendiri. I don't know… maybe you don't need me at all. Maybe I should stop depending on you for random chats or comfort. Tapi di sisi lain, aku tau aku memang orangnya kayak gini kalau aku care sama orang, aku akan tunjukin, even if it's messy, even if it's impulsive. That's why, kadang aku nggak tau gimana harus balance antara give space dan still being myself. And pls kamu juga kalo mau cerita atau chat, just chat me ya Faiz! aku seneng tau!!.</p>
+            
+            <p>Oh my god, aku juga maaf lagi nih ya… aku tuh kadang kurang ajar banget, ya. Please, kamu kalau misalnya nggak suka, please bilang aja. Aku tuh harus dibilangin. Kadang aku niatnya bercanda, Faiz, dan ya… kadang serius sih, ya. Oh my god, aku sorry banget, aku tuh masih kepikiran dan malu banget soal satu hal… I suddenly call you "love" that time. Oh my god, aku malu banget, jujur malu banget. Aku pikirin terus, aku masih nyalahin diriku sendiri soal itu. Kayak… tiba-tiba bilang kamu "love" and terus ngirim kamu sticker love-love HAHAHAH. Kayak keliatan banget… oh my god, aku malu sih. Aku nggak tau apa yang ada di pikiranku saat itu, mungkin aku terlalu kebawa momen, maybe impulsive again, dan sampai sekarang aku masih cringe sendiri kalau ingat.</p>
+            
+            <div class="quote">
+                "Briga je jezik koji svi razumiju.<br>
+                Care is a language everyone understands."
+            </div>
+            
+            <p>I know I'm overthinking a lot. Tapi waktu aku liat kamu respon dengan baik, bahkan welcoming, aku jadi mikir… maybe you enjoy it too? Tapi nanti balik lagi ke pikiran: or maybe you're just being polite. Dan itu bikin aku stuck di loop yang nggak enak, pengen share ke kamu, tapi juga pengen ngasih space. Aku capek sih sama pikiran sendiri, tapi ya… that's me. Aku cuma nggak mau bikin hidup kamu berat gara-gara aku.</p>
+            
+            <p>So yeah, sorry again if all of this ever felt too much. Thank you for being kind, for reading this far, for letting me be a little piece in your day. I hope you're always surrounded by peace, kindness, and good energy. And if one day you forget all about this… it's fine. Just know that at one point in time, someone out here truly wished you well — with all their heart.</p>
+            
+            <div class="signature">
+                — Silvia
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Open letter button
+        const openBtn = document.getElementById('openBtn');
+        const openingScene = document.getElementById('openingScene');
+        const mainContainer = document.getElementById('mainContainer');
+        
+        openBtn.addEventListener('click', () => {
+            openingScene.style.opacity = '0';
+            openingScene.style.pointerEvents = 'none';
+            mainContainer.style.display = 'block';
+            setTimeout(() => {
+                mainContainer.style.opacity = '1';
+            }, 100);
+        });
+
+        // Floating elements
+        const floatingContainer = document.getElementById('floatingContainer');
+        const floatingSymbols = ['✦', '✧', '✿', '❀', '•'];
+        
+        function createFloatingElement() {
+            const element = document.createElement('div');
+            element.className = 'floating-item';
+            element.textContent = floatingSymbols[Math.floor(Math.random() * floatingSymbols.length)];
+            element.style.left = `${Math.random() * 100}vw`;
+            element.style.animationDuration = `${Math.random() * 8 + 6}s`;
+            element.style.animationDelay = `${Math.random() * 3}s`;
+            
+            floatingContainer.appendChild(element);
+            
+            // Remove element after animation completes
+            setTimeout(() => {
+                element.remove();
+            }, 10000);
+        }
+        
+        // Create elements periodically
+        setInterval(createFloatingElement, 800);
+    </script>
+</body>
+</html>
